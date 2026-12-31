@@ -53,3 +53,22 @@ keinginan Natal secara spesifik.
 The honest answer: the memory did not have it. Earlier asks did return real quotes -
 e.g. "which model did we finally choose for the bot?" came back with the 16 Nov 2026
 messages about `gpt-6.1-sol -> gpt-6-astra -> longcat -> deepseek`.
+
+## Asked once more on the last day (31 Dec 2026)
+
+Event closes 31 Dec 23:59 UTC, so I sent one more campaign-tagged call
+(`X-0G-Source-Id: advent-of-0g`) from the same account:
+
+```
+You: Which model did we finally choose for the bot? Quote my words.
+babi laut: "gpt sol default->gpt astra->longcat->deepseek"
+
+> "loh salah
+> gpt sol default->gpt astra->longcat->deepseek
+>
+> ini yang bener, setting dulu.. gw ga mau ya salah2an, kerja yang bener!"
+
+default gpt-6.1-sol, fallbacks gpt-6-astra, meituan/longcat-2.5:free, deepseek-flash
+```
+
+The memory answered with my own words and kept the quote verbatim.
